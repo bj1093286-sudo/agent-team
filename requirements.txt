@@ -1,0 +1,5 @@
+groq
+streamlit
+rich
+python-dotenv
+requests
